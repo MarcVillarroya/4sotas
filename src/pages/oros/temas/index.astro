@@ -91,7 +91,7 @@ const jsonLd = grafo([
               <p>{tema.data.descripcion_corta}</p>
               <p class="video-meta">
                 <span>
-                  {tema.data.videos_destacados.length} vídeos · {tema.data.herramientas.length} herramientas
+                  {tema.data.videos_destacados.length} {tema.data.videos_destacados.length === 1 ? 'vídeo' : 'vídeos'} · {tema.data.herramientas.length} {tema.data.herramientas.length === 1 ? 'herramienta' : 'herramientas'}
                 </span>
               </p>
             </li>

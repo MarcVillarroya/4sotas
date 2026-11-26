@@ -380,6 +380,28 @@ h1 {
 
 .prose table {
   font-size: 1rem;
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* La tabla scrollea dentro de su columna en vez de empujar el documento. */
+.prose table > thead,
+.prose table > tbody {
+  display: table;
+  width: 100%;
+}
+
+.mobile-nav nav {
+  min-width: 0;
+  max-width: 100%;
+}
+
+@media (max-width: 1000px) {
+  .mobile-nav nav a {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
 }
 
 .prose > section + section {
@@ -722,5 +744,22 @@ ul.catalog h3 a,
   .prose {
     max-width: none;
     font-size: 11.5pt;
+  }
+}
+
+/* Etiquetas de carta y antetítulo: en móvil no se parte el nombre del palo. */
+@media (max-width: 767px) {
+  .v21-card-label {
+    font-size: 0.875rem;
+    letter-spacing: 0.04em;
+  }
+
+  .v21-card-label span {
+    white-space: nowrap;
+  }
+
+  .hero-v3 .eyebrow {
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
   }
 }
