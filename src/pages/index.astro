@@ -74,7 +74,7 @@ const entradas = [
     </div>
     <figure class="v21-character">
       <div class="v21-card-label"><Sprite familia="emblems" nombre="oros" size={40} inmediato /><span>SOTA DE OROS</span></div>
-      <Sprite familia="sota-oros" nombre="sota-bienvenida" personaje inmediato />
+      <img class="medallon" src={url('/assets/marca/oros-512.png')} width="320" height="320" alt="Sota de Oros, medallón del canal" decoding="async" fetchpriority="high" />
       <figcaption>La baraja empieza por Oros.</figcaption>
     </figure>
   </section>
@@ -118,7 +118,7 @@ const entradas = [
         palos.map((p) => (
           <article class={p.data.estado === 'activa' ? 'suit active' : 'suit'}>
             <span class="symbol" aria-hidden="true">
-              <Sprite familia="emblems" nombre={p.data.palo} size={40} />
+              <img class="suit-logo" src={url(`/assets/marca/${p.data.palo}-192.png`)} width="96" height="96" alt="" loading="lazy" decoding="async" />
             </span>
             <h3>
               {p.data.estado === 'activa' ? <a class="text-link" href={url('/oros/')}>{p.data.nombre}</a> : p.data.nombre}

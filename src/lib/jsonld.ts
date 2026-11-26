@@ -31,7 +31,7 @@ export const organizacion = (origen: string): Nodo => ({
   '@id': `${origen}#organizacion`,
   name: MARCA,
   url: `${origen}/`,
-  logo: { '@type': 'ImageObject', url: `${origen}/assets/mark.svg`, width: 40, height: 44 },
+  logo: { '@type': 'ImageObject', url: `${origen}/assets/marca/marca-512.png`, width: 512, height: 512 },
   inLanguage: 'es-ES',
   // Principios editoriales publicados: metodología y fuentes, no una promesa genérica.
   publishingPrinciples: `${origen}/metodologia/`,
