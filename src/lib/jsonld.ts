@@ -140,7 +140,7 @@ export const articulo = (params: {
       ? { dateModified: params.actualizadoISO || params.publicadoISO }
       : {}),
     inLanguage: 'es-ES',
-    image: params.imagen ?? `${origen}/assets/og/4sotas.png`,
+    image: params.imagen ?? `${origen}/assets/og/4sotas-v4.png`,
     author: { '@type': 'Person', name: params.autor.nombre, ...(params.autor.url ? { url: params.autor.url } : {}) },
     publisher: { '@id': `${origen}#organizacion` },
     isPartOf: { '@id': `${origen}#sitio` },
