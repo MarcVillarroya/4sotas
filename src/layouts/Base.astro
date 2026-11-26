@@ -69,9 +69,9 @@ const imagenSocial = ogAbsoluta(canonica, url(ogImagen));
     <meta name="twitter:title" content={tituloFinal} />
     <meta name="twitter:description" content={descripcion} />
     <meta name="twitter:image" content={imagenSocial} />
-    <link rel="icon" href={url('/assets/mark.svg')} type="image/svg+xml" />
-    <link rel="icon" href={url('/favicon.ico')} sizes="48x48" />
-    <link rel="apple-touch-icon" href={url('/apple-touch-icon.png')} />
+    <link rel="icon" href={url('/assets/mark.svg?v=3')} type="image/svg+xml" />
+    <link rel="icon" href={url('/favicon.ico?v=3')} sizes="48x48" />
+    <link rel="apple-touch-icon" href={url('/apple-touch-icon.png?v=3')} />
     {/* Precarga de las tres caras que se usan sobre el pliegue: sin ella, font-display:swap
         provoca un intercambio tardío y CLS medido de 0,184 en la guía a 768 px. */}
     <link rel="preload" href={fuenteTexto} as="font" type="font/woff2" crossorigin />
