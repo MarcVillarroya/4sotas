@@ -1,5 +1,5 @@
 id: vid-yNzk0Yr7504
-status: revision
+status: publicado
 universo: oros
 creado: 2026-11-24
 publicado: 2026-11-29
@@ -24,9 +24,9 @@ duracion_iso: PT14M3S
 miniatura: https://i.ytimg.com/vi/yNzk0Yr7504/maxresdefault.jpg
 miniatura_local: /assets/videos/yNzk0Yr7504.webp
 insercion: disponible
-estado_youtube: programado
-privacidad_api: private
-verificado_en: 2026-11-24
+estado_youtube: publico
+privacidad_api: public
+verificado_en: 2026-11-29
 idioma: es
 temas:
   - tema-nomina

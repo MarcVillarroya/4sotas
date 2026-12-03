@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-22T15:51:04.627Z",
+  "generated_at": "2026-12-03T20:54:58.602Z",
   "root": "/home/hermesiarco/Escritorio/Proyectos/4sotas",
   "site": "https://4sotas.com",
   "base": "",
   "entries": {
     "sotas": 4,
-    "temas": 8,
+    "temas": 11,
     "articulos": 9,
-    "videos": 30,
+    "videos": 36,
     "series": 1,
     "herramientas": 5,
     "glosario": 14,
@@ -15,10 +15,16 @@
     "autores": 2
   },
   "dist": {
-    "htmls": 70,
-    "sitemapLocs": 69
+    "htmls": 79,
+    "sitemapLocs": 78
   },
   "blockers": [],
-  "warnings": [],
+  "warnings": [
+    {
+      "code": "W-VIDEO-SIN-FICHA",
+      "where": "audit/inventory.json",
+      "msg": "vídeo público sin ficha en el sitio: ABFr92T17Ts"
+    }
+  ],
   "verdict": "ok"
 }

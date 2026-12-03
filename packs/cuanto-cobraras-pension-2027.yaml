@@ -1,0 +1,72 @@
+# 4 Sotas · pack editorial del short «¿Cuánto cobrarás de pensión en 2027?».
+#
+# Fuente: pack de producción de pensiones-2027 (short 01), SRT revisado y
+# ficha de entrega del 25-nov-2026. El vídeo se publicó el 30-nov-2026 con la
+# estimación del 3,6 %; el dato definitivo posterior fue del 3,5 %. La ficha
+# conserva la cifra que dice el vídeo y lo advierte en `que_no_cubre`.
+# Publicado: domingo 30-nov-2026, 14:30 Europe/Madrid (CET, UTC+1) = 13:30Z.
+
+titulo: "¿Cuánto cobrarás de pensión en 2027?"
+
+slug: cuanto-cobraras-pension-2027
+
+descripcion_corta: "La subida estimada del 3,6 % traducida a euros: 54 € más por paga y 756 € brutos al año en 14 pagas para una pensión de 1.500 €."
+
+seo_descripcion: "Pensión 2027: cuánto sube con el 3,6 % estimado. Ejemplos de 1.000, 1.500 y 2.000 € al mes y el incremento anual en 14 pagas."
+
+resumen_editorial: "Las pensiones contributivas podrían subir un 3,6 % en 2027. Una pensión de 1.500 € pasaría a 1.554 €: 54 € más por paga y 756 € brutos al año en 14 pagas. Es una estimación basada en la media del IPC de doce meses; la cifra definitiva se conoce cuando el INE publica el dato de noviembre."
+
+que_cubre:
+  - "Cuánto sube la pensión según la media del IPC de doce meses (art. 58 LGSS)."
+  - "Tres ejemplos en euros: 1.000, 1.500 y 2.000 € al mes."
+  - "El incremento anual en 14 pagas: 504, 756 y 1.008 € brutos."
+
+que_no_cubre:
+  - "No es la cifra oficial: es una estimación con el 3,6 % provisional."
+  - "No cubre las pensiones mínimas ni las no contributivas, que tienen incrementos específicos."
+
+para_quien: "Pensionistas, hijos y nietos de pensionistas y cualquier persona que quiera entender la subida en dinero real."
+
+temas:
+  - tema-trabajo
+  - tema-nomina
+
+keywords:
+  - pensiones 2027
+  - subida pensiones
+  - revalorizacion pensiones
+  - IPC
+  - pension
+  - jubilacion
+  - 14 pagas
+  - Seguridad Social
+  - finanzas personales
+  - Sota de Oros
+
+relacionados:
+  - vid-ex3tzPQ0tPA
+
+fuentes:
+  - "Ministerio de Inclusión, Seguridad Social y Migraciones · Primer paso para la revalorización de las pensiones en 2027 (13-11-2026): https://www.inclusion.gob.es/es/w/el-consejo-de-ministros-da-el-primer-paso-para-la-revalorizacion-de-las-pensiones-en-2027"
+  - "INE · Calendario y serie del IPC (variación anual, índice general nacional, serie IPC290750): https://www.ine.es/dynt3/Calendario/calenHTML.htm"
+  - "Ley General de la Seguridad Social, art. 58: https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+
+disclaimer: "Estimación con el 3,6 % provisional. La subida definitiva depende del IPC de noviembre y de la norma que se apruebe; las pensiones mínimas y no contributivas tienen incrementos específicos. No es asesoramiento financiero."
+
+capitulos: []
+
+transcripcion:
+  estado: revisada
+  fuente: /home/hermesiarco/Escritorio/Proyectos/_bloqueados-pensiones/pensiones-2027/out/pensiones-2027-short01-es.srt
+
+publicar_en: "2026-11-30T14:30:00+01:00"
+
+miniatura: public/assets/videos/yD5Xexc_Vbw.webp
+miniatura_youtube: pendiente_marc
+
+video: /home/hermesiarco/Escritorio/_entregas-sota/pensiones-2027-short01-v2.mp4
+duracion_iso: PT38S
+
+autorias:
+  redactor: aut-marc-villarroya
+  revisor: aut-revision-factual-qa

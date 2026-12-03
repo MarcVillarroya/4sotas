@@ -1,5 +1,5 @@
 id: vid-ucYOQNzK6E0
-status: revision
+status: publicado
 universo: oros
 creado: 2026-11-25
 publicado: 2026-11-25
@@ -24,9 +24,9 @@ duracion_iso: PT45S
 miniatura: https://i.ytimg.com/vi/ucYOQNzK6E0/maxresdefault.jpg
 miniatura_local: /assets/videos/ucYOQNzK6E0.webp
 insercion: disponible
-estado_youtube: programado
-privacidad_api: private
-verificado_en: 2026-11-25
+estado_youtube: publico
+privacidad_api: public
+verificado_en: 2026-12-03
 idioma: es
 temas:
   - tema-ahorro

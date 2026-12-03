@@ -1,0 +1,68 @@
+# 4 Sotas · pack editorial de «Te toca el Gordo, pero no cobras 400.000 €».
+#
+# Fuente: ficha de publicación del short 03 de gordo-navidad (25-nov-2026),
+# SRT revisado y dossier de Navidad 2026 de SELAE.
+# Máster: out/gordo-v2.mp4 · 35,477 s · 1080×1920 · 30 fps.
+# Programación: viernes 4-dic-2026, 15:30 Europe/Madrid (CET, UTC+1) = 14:30Z.
+
+titulo: "Te toca el Gordo, pero no cobras 400.000 €"
+
+slug: gordo-navidad-2026
+
+descripcion_corta: "El Gordo reparte 400.000 € por décimo, pero Hacienda se queda el 20 % de lo que supera 40.000 €. Si compartes el décimo, el premio y el impuesto se dividen."
+
+seo_descripcion: "Cuánto se cobra de verdad con el Gordo de Navidad 2026: 400.000 € brutos, 40.000 € exentos y un 20 % sobre el resto. Ejemplo con décimo compartido."
+
+resumen_editorial: "El Gordo de Navidad reparte 400.000 € por décimo, pero no llegan íntegros: los primeros 40.000 € están exentos y Hacienda retiene el 20 % del resto, 72.000 €. El premio neto es de 328.000 €. Si el décimo se comparte, el premio y la retención se dividen en la misma proporción."
+
+que_cubre:
+  - "Cuánto se queda Hacienda de un décimo del Gordo: 40.000 € exentos y 20 % sobre 360.000 €."
+  - "El premio neto: 328.000 € si el décimo es de una sola persona."
+  - "Qué pasa si el décimo se comparte: el premio y la retención se reparten."
+
+que_no_cubre:
+  - "No cubre otros premios de la Lotería de Navidad ni la fiscalidad de otros países."
+  - "No es asesoramiento fiscal: cada situación puede tener particularidades."
+
+para_quien: "Para quien juega el Gordo y quiere saber cuánto le llegaría de verdad a la cuenta."
+
+temas:
+  - tema-impuestos
+
+keywords:
+  - Gordo Navidad
+  - loteria Navidad
+  - premio 400000
+  - impuestos loteria
+  - Hacienda
+  - decimo compartido
+  - "328000"
+  - finanzas personales
+  - Sota de Oros
+
+relacionados: []
+
+fuentes:
+  - "SELAE · Dossier de Navidad 2026: https://www.loteriasyapuestas.es/f/loterias/documentos/Loter%C3%ADa%20Nacional/Dossier%20de%20prensa/DOSSIER-NAVIDAD-2026.pdf"
+  - "Ley 35/2006 del IRPF, disposición adicional trigésima tercera: https://www.boe.es/eli/es/l/2006/11/28/35/con/20261007"
+  - "Agencia Tributaria · Premios del sorteo de la Lotería de Navidad: https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2025/diciembre/15/premios-sorteo-loteria-navidad.html"
+
+disclaimer: "Ejemplo con un décimo de una sola persona. La retención estatal es del 20 % sobre el premio que supera 40.000 €; pueden aplicarse otras retenciones o circunstancias. No es asesoramiento fiscal."
+
+capitulos: []
+
+transcripcion:
+  estado: revisada
+  fuente: /home/hermesiarco/Escritorio/Proyectos/gordo-navidad/out/gordo-navidad-short03-es.srt
+
+publicar_en: "2026-12-04T15:30:00+01:00"
+
+miniatura: public/assets/videos/DUlA_4KY8HQ.webp
+miniatura_youtube: pendiente_marc
+
+video: /home/hermesiarco/Escritorio/Proyectos/gordo-navidad/out/gordo-v2.mp4
+duracion_iso: PT36S
+
+autorias:
+  redactor: aut-marc-villarroya
+  revisor: aut-revision-factual-qa

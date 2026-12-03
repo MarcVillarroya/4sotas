@@ -1,0 +1,97 @@
+# 4 Sotas · pack editorial de «Pensiones 2027: ¿aguantará el acueducto español?».
+#
+# Fuente: guion canónico V2 (docs/GUION-V2.md), dossier de cifras
+# (docs/FUENTES-DATOS.md) y timeline real del máster V4.2.
+# Máster: out/acueducto-v4.2.mp4 · 535,933 s · 16.078 frames · 1920×1080 · 30 fps.
+# La miniatura de YouTube se sube a mano en Studio; `miniatura` es el PÓSTER WEB.
+# Programación: domingo 6-dic-2026, 11:00 Europe/Madrid (CET, UTC+1) = 10:00Z.
+
+titulo: "Pensiones 2027: ¿aguantará el acueducto español?"
+
+slug: pensiones-2027-acueducto
+
+descripcion_corta: "Tu pensión no está guardada en una cuenta con tu nombre. El documental recorre el acueducto que sostiene a los pensionistas y quién tendrá que subir el agua."
+
+seo_descripcion: "Cómo funciona el sistema de pensiones en España: de dónde sale el dinero, cuánto cuesta y qué pasa cuando cambia el equilibrio entre trabajadores y jubilados."
+
+resumen_editorial: "Tu pensión no está guardada en una cuenta con tu nombre. Cada mes, las cotizaciones de quienes trabajan pagan la pensión de quienes ya se jubilaron: es un acueducto que no almacena el agua, la hace pasar. El documental recorre de dónde sale el dinero, a quién llega (10.568.107 pensiones), qué presión soporta (2,36 ocupados por pensionista) y qué decisiones hacen falta para que el agua siga llegando en 2027."
+
+que_cubre:
+  - "Cómo funciona el sistema de reparto: la cotización de hoy paga la pensión de hoy, sin una hucha con tu nombre."
+  - "De dónde sale el dinero y en qué se va: cotizaciones, transferencias del Estado, gasto y déficit del sistema."
+  - "Las cifras que sostienen el debate: 10.568.107 pensiones, pensión media de 1.580,60 € y brecha de género del 29,2 %."
+  - "La presión demográfica y las palancas reales: empleo, productividad, inmigración, impuestos o menos pensión."
+
+que_no_cubre:
+  - "No es asesoramiento financiero ni una predicción electoral: analiza el sistema con datos publicados."
+  - "No entra en el detalle de cada modalidad de pensión ni en casos personales de jubilación."
+
+para_quien: "Para quien cotiza y quiere entender qué hay detrás de su nómina, y para quien cobra una pensión y quiere saber qué sostiene el sistema."
+
+temas:
+  - tema-trabajo
+  - tema-nomina
+
+keywords:
+  - pensiones 2027
+  - sistema de pensiones
+  - pensiones España
+  - subida pensiones 2027
+  - edad de jubilación
+  - Fondo de Reserva
+  - Seguridad Social
+  - déficit pensiones
+  - pacto de Toledo
+  - pensiones y demografía
+  - finanzas personales
+  - Sota de Oros
+
+relacionados:
+  - vid-M9EhU06FlUA
+  - vid-yNzk0Yr7504
+
+fuentes:
+  - "Ministerio de Inclusión, Seguridad Social y Migraciones · Estadística de pensiones, noviembre de 2026: 10.568.107 pensiones y 28.814,9 M€ de nómina total."
+  - "Ministerio de Inclusión · Presupuestos de la Seguridad Social 2025: cotizaciones 176.918 M€, transferencias del Estado 47.815 M€ y déficit de 7.387 M€."
+  - "Seguridad Social · Fondo de Reserva: 15.267 M€ a 31-03-2026 y previsión de 19.841 M€ a 31-12-2026."
+  - "INE · Esperanza de vida 2025: 84,05 años; 21,86 años más a los 65."
+  - "INE · Movimiento Natural de la Población 2025: 321.684 nacimientos y fecundidad de 1,11."
+  - "Comisión Europea · Ageing Report 2024: proyección de 15,6 millones de pensionistas en 2050 y ratio de 1,37 ocupados por pensionista."
+  - "Banco de España · Deuda de las Administraciones Públicas, septiembre de 2026: 136.000 M€ de la Seguridad Social, ~146.000 M€ tras el préstamo de octubre."
+  - "OCDE · Pensions at a Glance 2025: comparación internacional de la edad de jubilación y la generosidad del sistema."
+
+disclaimer: "Contenido educativo e informativo. Las cifras son datos publicados por la Seguridad Social, el INE, el Banco de España y la Comisión Europea a noviembre de 2026; las proyecciones se indican como tales. No es asesoramiento financiero ni una recomendación de voto."
+
+capitulos:
+  - titulo: "El acueducto: cómo funciona el sistema"
+    segundo: 0
+  - titulo: "De dónde sale el dinero"
+    segundo: 56
+  - titulo: "A quién llega y cuánto cobra"
+    segundo: 128
+  - titulo: "La presión: menos trabajadores, más pensionistas"
+    segundo: 210
+  - titulo: "El Fondo de Reserva"
+    segundo: 288
+  - titulo: "La edad de jubilación y las reglas"
+    segundo: 352
+  - titulo: "La factura: déficit y deuda"
+    segundo: 405
+  - titulo: "Qué pasará con tu pensión"
+    segundo: 474
+
+transcripcion:
+  estado: revisada
+  fuente: /home/hermesiarco/Escritorio/Proyectos/pensiones-acueducto/out/acueducto-v4.2.es.srt
+
+publicar_en: "2026-12-06T11:00:00+01:00"
+
+miniatura: public/assets/videos/acueducto-pensiones-poster.webp
+miniatura_youtube: pendiente_marc
+
+video: /home/hermesiarco/Escritorio/Proyectos/pensiones-acueducto/out/acueducto-v4.2.mp4
+duracion_iso: PT8M56S
+
+autorias:
+  redactor: aut-marc-villarroya
+  revisor: aut-revision-factual-qa

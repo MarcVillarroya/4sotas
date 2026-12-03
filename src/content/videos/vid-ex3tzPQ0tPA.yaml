@@ -1,0 +1,69 @@
+id: vid-ex3tzPQ0tPA
+status: revision
+universo: oros
+creado: 2026-12-03
+publicado: 2026-12-03
+revisado_factual: 2026-12-03
+sensibilidad: baja
+procedencia: original
+autorias:
+  redactor: aut-marc-villarroya
+  revisor: aut-revision-factual-qa
+fuentes: []
+seo:
+  descripcion: "Cómo funciona el sistema de pensiones en España: de dónde sale el dinero, cuánto cuesta y qué pasa cuando cambia el equilibrio entre trabajadores y jubilados."
+  noindex: false
+actualizacion:
+  politica: revision-anual
+youtube_id: ex3tzPQ0tPA
+slug: pensiones-2027-acueducto
+titulo: "Pensiones 2027: ¿aguantará el acueducto español?"
+descripcion_corta: Tu pensión no está guardada en una cuenta con tu nombre. El documental recorre el acueducto que sostiene a los pensionistas y quién tendrá que subir el agua.
+publicado_en: 2026-12-06
+duracion_iso: PT8M56S
+miniatura: https://i.ytimg.com/vi/ex3tzPQ0tPA/maxresdefault.jpg
+miniatura_local: /assets/videos/ex3tzPQ0tPA.webp
+insercion: disponible
+estado_youtube: programado
+privacidad_api: private
+verificado_en: 2026-12-03
+idioma: es
+temas:
+  - tema-trabajo
+  - tema-nomina
+relacionados:
+  - vid-M9EhU06FlUA
+  - vid-yNzk0Yr7504
+transcripcion: false
+capitulos:
+  - titulo: "El acueducto: cómo funciona el sistema"
+    segundo: 0
+  - titulo: De dónde sale el dinero
+    segundo: 56
+  - titulo: A quién llega y cuánto cobra
+    segundo: 128
+  - titulo: "La presión: menos trabajadores, más pensionistas"
+    segundo: 210
+  - titulo: El Fondo de Reserva
+    segundo: 288
+  - titulo: La edad de jubilación y las reglas
+    segundo: 352
+  - titulo: "La factura: déficit y deuda"
+    segundo: 405
+  - titulo: Qué pasará con tu pensión
+    segundo: 474
+informacion:
+  estado: completo
+  resumen: "Tu pensión no está guardada en una cuenta con tu nombre. Cada mes, las cotizaciones de quienes trabajan pagan la pensión de quienes ya se jubilaron: es un acueducto que no almacena el agua, la hace pasar. El documental recorre de dónde sale el dinero, a quién llega (10.568.107 pensiones), qué presión soporta (2,36 ocupados por pensionista) y qué decisiones hacen falta para que el agua siga llegando en 2027."
+  que_cubre:
+    - "Cómo funciona el sistema de reparto: la cotización de hoy paga la pensión de hoy, sin una hucha con tu nombre."
+    - "De dónde sale el dinero y en qué se va: cotizaciones, transferencias del Estado, gasto y déficit del sistema."
+    - "Las cifras que sostienen el debate: 10.568.107 pensiones, pensión media de 1.580,60 € y brecha de género del 29,2 %."
+    - "La presión demográfica y las palancas reales: empleo, productividad, inmigración, impuestos o menos pensión."
+  que_no_cubre:
+    - "No es asesoramiento financiero ni una predicción electoral: analiza el sistema con datos publicados."
+    - No entra en el detalle de cada modalidad de pensión ni en casos personales de jubilación.
+  para_quien: Para quien cotiza y quiere entender qué hay detrás de su nómina, y para quien cobra una pensión y quiere saber qué sostiene el sistema.
+  origen: paquete-publicacion
+  faltan: []
+  heredado: false
