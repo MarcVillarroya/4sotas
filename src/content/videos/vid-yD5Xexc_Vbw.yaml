@@ -42,8 +42,7 @@ informacion:
     - "Tres ejemplos en euros: 1.000, 1.500 y 2.000 € al mes."
     - "El incremento anual en 14 pagas: 504, 756 y 1.008 € brutos."
   que_no_cubre:
-    - "No es la cifra oficial: es una estimación con el 3,6 % provisional."
-    - "El dato definitivo publicado después es del 3,5 %: el vídeo conserva la estimación del 3,6 % con la que se grabó."
+    - "No es la cifra oficial: es una estimación con el 3,6 % provisional; el dato definitivo publicado después es del 3,5 %."
     - "No cubre las pensiones mínimas ni las no contributivas, que tienen incrementos específicos."
   para_quien: Pensionistas, hijos y nietos de pensionistas y cualquier persona que quiera entender la subida en dinero real.
   origen: paquete-publicacion
