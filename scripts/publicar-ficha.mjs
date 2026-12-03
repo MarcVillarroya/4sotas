@@ -264,7 +264,7 @@ function main() {
   if (commit.codigo !== 0) salir(1, `publicar-ficha: git commit falló: ${commit.salida}`);
   console.log(commit.salida.split('\n')[0]);
 
-  const push = git(['push', 'origin', 'main']);
+  const push = git(['push', 'origin', 'HEAD:main']);
   if (push.codigo !== 0) {
     informe({ ok: false, youtube_id: YT_ID, privacidad, ficha: candidata, cambios: parches, escrito: true, commit: true, push: false, error: push.salida });
     salir(1, `publicar-ficha: el commit está hecho pero el push falló (revisa permisos o protección de rama):\n${push.salida}`);
