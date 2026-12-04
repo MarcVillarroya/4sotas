@@ -1,0 +1,63 @@
+# 4 Sotas · pack editorial de «¿Cuánto dinero nos gastamos realmente en Navidad?».
+# Fuente: máster V1 aprobado (out/SOTA-short-navidad-v1.mp4), guion de 7 líneas y SRT revisado.
+# Cifras: informe «Navidad 2026» de Sensormatic Solutions (encuesta a más de 1.000 consumidores).
+# Simulación de planificación: 41 € × 12 meses = 492 €, sin intereses ni rentabilidad.
+# Programación: viernes 11-dic-2026, 15:30 Europe/Madrid (CET, UTC+1) = 14:30Z.
+
+titulo: "¿Cuánto dinero nos gastamos realmente en Navidad?"
+slug: navidad-gasto
+
+descripcion_corta: "Los hogares españoles prevén gastar 482,90 € de media solo en regalos, un 4,5 % más que en 2025. Apartando 41 € al mes llegarías a diciembre con 492 €."
+
+seo_descripcion: "Navidad 2026: 482,90 € de media solo en regalos, un 4,5 % más. Cómo repartir el gasto con 41 € al mes para no pagarlo todo en diciembre."
+
+resumen_editorial: "El informe «Navidad 2026» de Sensormatic Solutions sitúa el presupuesto medio previsto por hogar para regalos en 482,90 €, un 4,5 % más que en 2025. Es una previsión de encuesta y solo cubre regalos: quedan fuera cenas, viajes y celebraciones, que se concentran en las mismas semanas. La alternativa sencilla es apartar 41 € al mes durante doce meses: 492 € disponibles en diciembre, sin intereses ni rentabilidad."
+
+que_cubre:
+  - "Cuánto prevén gastar los hogares españoles en regalos esta Navidad, según Sensormatic."
+  - "Por qué 482,90 € no es el gasto total de la Navidad: faltan cenas, viajes y celebraciones."
+  - "Cómo repartir ese gasto con 41 € al mes durante doce meses hasta llegar a 492 €."
+  - "Que el dato es una previsión de encuesta, no un desembolso ya registrado."
+
+que_no_cubre:
+  - "No da una cifra oficial única: otros estudios estiman el gasto navideño de otra forma."
+  - "No culpabiliza el gasto navideño ni recomienda dejar de comprar regalos."
+
+para_quien: "Para quien llega a diciembre con la cuesta de los regalos y quiere una forma sencilla de no pagarlo todo de golpe."
+
+temas:
+  - tema-consumo
+
+keywords:
+  - navidad
+  - regalos
+  - presupuesto
+  - ahorro
+  - consumo
+  - economia
+
+relacionados: []
+
+fuentes:
+  - "Sensormatic Solutions — Informe «Navidad 2026. Perspectivas del Consumidor Español y Tendencias del Retail»: https://www.sensormatic.com/es_es/resources/pr/2026/2026-global-top-busiest-days"
+  - "Think with Google — Guía ecommerce Navidad 2026: https://business.google.com/es/think/consumer-insights/christmas-2026-ecommerce-guide-late-shoppers/"
+
+disclaimer: "Divulgación, no asesoramiento financiero. Los 482,90 € son una previsión media de gasto en regalos según la encuesta de Sensormatic Solutions, no el gasto total de la Navidad ni una cifra oficial universal. Los 492 € son una simulación de ahorro sin intereses ni rentabilidad."
+
+capitulos: []
+
+transcripcion:
+  estado: revisada
+  fuente: /home/hermesiarco/Escritorio/Proyectos/sota-short-navidad/out/navidad-gasto.srt
+
+publicar_en: "2026-12-11T15:30:00+01:00"
+
+miniatura: public/assets/videos/navidad-gasto-poster.webp
+miniatura_youtube: no_aplica_short
+
+video: /home/hermesiarco/Escritorio/Proyectos/sota-short-navidad/out/SOTA-short-navidad-v1.mp4
+duracion_iso: PT39S
+
+autorias:
+  redactor: aut-marc-villarroya
+  revisor: aut-revision-factual-qa
