@@ -1,5 +1,5 @@
 id: vid-FCwTf6yLlhg
-status: revision
+status: publicado
 universo: oros
 creado: 2026-12-04
 publicado: 2026-12-04
@@ -24,8 +24,8 @@ duracion_iso: PT41S
 miniatura: https://i.ytimg.com/vi/FCwTf6yLlhg/maxresdefault.jpg
 miniatura_local: /assets/videos/FCwTf6yLlhg.webp
 insercion: disponible
-estado_youtube: programado
-privacidad_api: private
+estado_youtube: publico
+privacidad_api: public
 verificado_en: 2026-12-04
 idioma: es
 temas:
