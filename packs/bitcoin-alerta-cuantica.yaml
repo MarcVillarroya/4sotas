@@ -1,0 +1,64 @@
+# 4 Sotas · pack editorial de «Bitcoin cae por la alerta cuántica de Google y OpenAI».
+# Fuente: máster V3 aprobado (out/SOTA-short-cuantico-v3.mp4), guion de 8 líneas y SRT revisado.
+# Cifras: comunicado conjunto del 2-dic-2026; caída del 12,4 % hasta 50.861 $ el 3-dic (Reuters).
+# Regla del gráfico: 58.050 → 50.861 $ = -12,4 % (coherente con la fuente, no -13,7 %).
+# Programación: viernes 4-dic-2026, 15:30 Europe/Madrid (CET, UTC+1) = 14:30Z.
+
+titulo: "Bitcoin cae por la alerta cuántica de Google y OpenAI"
+slug: bitcoin-alerta-cuantica
+
+descripcion_corta: "Ocho tecnológicas avisan del riesgo cuántico y Bitcoin cae un 12,4 %. Qué podría romperse, qué no se ha demostrado y qué haría falta para protegerse."
+
+seo_descripcion: "Bitcoin cae un 12,4 % tras el aviso cuántico de Google, Microsoft y OpenAI: qué riesgo real tiene y qué falta por demostrar."
+
+resumen_editorial: "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firman un comunicado sobre criptografía poscuántica y Bitcoin cae un 12,4 %. Un ordenador cuántico potente podría romper las firmas ECDSA que protegen las criptomonedas, pero la misma amenaza alcanza a bancos, gobiernos y buena parte de Internet. Nadie ha demostrado un ataque así y la red puede migrar a criptografía resistente."
+
+que_cubre:
+  - "Por qué un ordenador cuántico pondría en riesgo las firmas digitales que protegen Bitcoin."
+  - "Qué dice exactamente el comunicado de las ocho tecnológicas y qué se ha demostrado, que es nada."
+  - "Por qué la amenaza no es solo de Bitcoin: alcanza a bancos, gobiernos y buena parte de Internet."
+  - "Qué haría falta para protegerse: migrar la red a criptografía resistente antes de que el riesgo sea real."
+
+que_no_cubre:
+  - "No predice el precio de Bitcoin ni recomienda comprar, vender o mantener criptomonedas."
+  - "No afirma que exista un ordenador cuántico capaz de romper Bitcoin hoy: eso no se ha demostrado."
+
+para_quien: "Para quien ha visto caer Bitcoin y leer «alerta cuántica» sin saber si es un riesgo real o una forma de vender miedo."
+
+temas:
+  - tema-inversion
+
+keywords:
+  - bitcoin
+  - criptomonedas
+  - cuantica
+  - tecnologia
+  - seguridad
+
+relacionados: []
+
+fuentes:
+  - "Comunicado conjunto sobre criptografía poscuántica (2 dic 2026), firmado por Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle: https://openai.com/index/joint-statement-post-quantum-cryptography/"
+  - "Reuters (3 dic 2026): las criptomonedas caen tras la alerta de las tecnológicas; Bitcoin hasta 50.861 $, un 12,4 % menos: https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+  - "NIST, estándares de criptografía poscuántica aprobados (FIPS 203/204/205): https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved"
+  - "Casa Blanca, declaración sobre cifrado (dic 2026): https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+
+disclaimer: "Divulgación, no asesoramiento financiero. El riesgo cuántico para Bitcoin es teórico y nadie ha demostrado públicamente un ataque; las cifras de mercado son las publicadas por Reuters el 3 de diciembre de 2026."
+
+capitulos: []
+
+transcripcion:
+  estado: revisada
+  fuente: /home/hermesiarco/Escritorio/Proyectos/sota-short-cuantico/out/bitcoin-alerta-cuantica-es.srt
+
+publicar_en: "2026-12-04T15:30:00+01:00"
+
+miniatura: public/assets/videos/bitcoin-alerta-cuantica-poster.webp
+miniatura_youtube: pendiente_marc
+
+video: /home/hermesiarco/Escritorio/Proyectos/sota-short-cuantico/out/SOTA-short-cuantico-v3.mp4
+duracion_iso: PT41S
+
+autorias:
+  redactor: aut-marc-villarroya
+  revisor: aut-revision-factual-qa
