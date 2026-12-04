@@ -1,0 +1,64 @@
+# 4 Sotas · pack editorial de «Tu hipoteca podría subir más de 1.000 € al año».
+# Fuente: máster V2 aprobado (out/SOTA-short-hipoteca-v2.mp4), guion de 7 líneas y SRT revisado.
+# Cifras: nota del Banco de España del 1-dic-2026 (euríbor 3,314 %, +1,097 p.p. interanual).
+# Simulación: 150.000 €, 25 años, variable, diferencial 1 %, sistema francés, sin seguros ni comisiones.
+# Programación: miércoles 9-dic-2026, 15:30 Europe/Madrid (CET, UTC+1) = 14:30Z.
+
+titulo: "Tu hipoteca podría subir más de 1.000 € al año"
+slug: hipoteca-euribor
+
+descripcion_corta: "El euríbor sube al 3,314 %, su nivel más alto desde julio de 2024. Qué supone para una hipoteca variable de 150.000 € a 25 años: de 728 € a 818 € al mes."
+
+seo_descripcion: "El euríbor sube al 3,314 %: una hipoteca variable de 150.000 € pasa de 728 € a 818 € al mes, 1.076 € más al año."
+
+resumen_editorial: "El euríbor a doce meses cierra noviembre en el 3,314 %, 1,097 puntos más que hace un año y su nivel más alto desde julio de 2024. En una hipoteca variable de 150.000 € a 25 años con diferencial del 1 %, la revisión anual lleva la cuota de 728,36 € a 817,99 €: 89,63 € más al mes y 1.075,56 € al año por la misma casa. Quien tenga tipo fijo firmado no nota la subida."
+
+que_cubre:
+  - "El dato del euríbor de noviembre y por qué es el más alto desde julio de 2024."
+  - "Cómo se traduce la subida en la cuota de una hipoteca variable concreta, mes a mes y año a año."
+  - "Por qué la revisión anual convierte 90 € mensuales en más de 1.000 € al año."
+  - "Qué pasa si la hipoteca es a tipo fijo: la cuota pactada no se revisa."
+
+que_no_cubre:
+  - "No predice hacia dónde irá el euríbor ni recomienda contratar un tipo fijo o variable."
+  - "No calcula el caso de cada hipoteca: la cifra es una simulación con supuestos explícitos."
+
+para_quien: "Para quien tiene hipoteca variable y ha oído que el euríbor sube sin saber cuánto le toca pagar de más."
+
+temas:
+  - tema-vivienda
+
+keywords:
+  - euribor
+  - hipoteca variable
+  - cuota hipotecaria
+  - vivienda
+  - economia
+  - banco de espana
+
+relacionados: []
+
+fuentes:
+  - "Banco de España (1 dic 2026): el euríbor se sitúa en el 3,314 % en noviembre, 1,097 puntos más que hace un año: https://www.bde.es/wbe/es/noticias-eventos/actualidad-banco-espana/notas-banco-espana/el-euribor-se-situa-en-el-3314-en-noviembre-1097-puntos-mas-que-hace-un-ano.html"
+  - "BOE (2026): resolución con los índices de referencia oficiales: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25354"
+  - "EFE (30 nov 2026): el euríbor sube al 3,314 %, la tasa más alta desde julio de 2024: https://efe.com/economia/2026-11-30/euribor-sube-noviembre-al-3314-tasa-mas-alta-desde-julio-2024/"
+
+disclaimer: "Divulgación, no asesoramiento financiero ni oferta. La cuota de 817,99 € es una simulación con 150.000 € pendientes, 25 años, diferencial del 1 % y revisión anual, calculada con el sistema francés sin seguros ni comisiones; cada hipoteca tiene sus condiciones."
+
+capitulos: []
+
+transcripcion:
+  estado: revisada
+  fuente: /home/hermesiarco/Escritorio/Proyectos/sota-short-hipoteca/out/hipoteca-euribor.srt
+
+publicar_en: "2026-12-09T15:30:00+01:00"
+
+miniatura: public/assets/videos/hipoteca-euribor-poster.webp
+miniatura_youtube: no_aplica_short
+
+video: /home/hermesiarco/Escritorio/Proyectos/sota-short-hipoteca/out/SOTA-short-hipoteca-v2.mp4
+duracion_iso: PT36S
+
+autorias:
+  redactor: aut-marc-villarroya
+  revisor: aut-revision-factual-qa
