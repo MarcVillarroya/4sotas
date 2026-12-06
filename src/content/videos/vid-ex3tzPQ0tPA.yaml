@@ -1,5 +1,5 @@
 id: vid-ex3tzPQ0tPA
-status: revision
+status: publicado
 universo: oros
 creado: 2026-12-03
 publicado: 2026-12-03
@@ -24,9 +24,9 @@ duracion_iso: PT8M56S
 miniatura: https://i.ytimg.com/vi/ex3tzPQ0tPA/maxresdefault.jpg
 miniatura_local: /assets/videos/ex3tzPQ0tPA.webp
 insercion: disponible
-estado_youtube: programado
-privacidad_api: private
-verificado_en: 2026-12-03
+estado_youtube: publico
+privacidad_api: public
+verificado_en: 2026-12-06
 idioma: es
 temas:
   - tema-trabajo
