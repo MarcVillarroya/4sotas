@@ -19,10 +19,8 @@ actualizacion:
   politica: revision-anual
 youtube_id: ex3tzPQ0tPA
 slug: pensiones-2027-acueducto
-titulo: "Pensiones 2027: ¿aguantará el acueducto español?"
-descripcion_corta: Tu pensión no está guardada en una cuenta con tu nombre. El
-  documental recorre el acueducto que sostiene a los pensionistas y quién tendrá
-  que subir el agua.
+titulo: "Pensiones 2027: ¿quién paga tu pensión en España?"
+descripcion_corta: "Tu pensión no está guardada en una hucha a tu nombre: las cotizaciones de quienes trabajan hoy y las aportaciones del Estado financian las pensiones actuales. ¿Y cuando hay más jubilados por cada trabajador?"
 publicado_en: 2026-12-06
 duracion_iso: PT8M56S
 miniatura: https://i.ytimg.com/vi/ex3tzPQ0tPA/maxresdefault.jpg
@@ -41,21 +39,21 @@ relacionados:
   - vid-yD5Xexc_Vbw
 transcripcion: false
 capitulos:
-  - titulo: "El acueducto: cómo funciona el sistema"
+  - titulo: Cómo funciona el sistema de pensiones
     segundo: 0
   - titulo: De dónde sale el dinero
     segundo: 56
-  - titulo: A quién llega y cuánto cobra
+  - titulo: Quién cobra una pensión y cuánto
     segundo: 128
-  - titulo: "La presión: menos trabajadores, más pensionistas"
+  - titulo: Menos trabajadores por pensionista
     segundo: 210
   - titulo: El Fondo de Reserva
     segundo: 288
-  - titulo: La edad de jubilación y las reglas
+  - titulo: Edad de jubilación y reglas de 2027
     segundo: 352
-  - titulo: "La factura: déficit y deuda"
+  - titulo: Déficit y deuda
     segundo: 405
-  - titulo: Qué pasará con tu pensión
+  - titulo: Qué significa para tu pensión
     segundo: 474
 informacion:
   estado: completo
@@ -70,8 +68,8 @@ informacion:
       de hoy, sin una hucha con tu nombre."
     - "De dónde sale el dinero y en qué se va: cotizaciones, transferencias del
       Estado, gasto y déficit del sistema."
-    - "Las cifras que sostienen el debate: 10.568.107 pensiones, pensión media
-      de 1.580,60 € y brecha de género del 29,2 %."
+    - "Las cifras que sostienen el debate: 10.568.107 pensiones, pensión media de
+      jubilación de 1.580,60 € y brecha de género del 29,2 %."
     - "La presión demográfica y las palancas reales: empleo, productividad,
       inmigración, impuestos o menos pensión."
   que_no_cubre:
