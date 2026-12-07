@@ -30,7 +30,7 @@ miniatura_local: /assets/videos/JDknkZIke1o.webp
 insercion: disponible
 estado_youtube: publico
 privacidad_api: public
-verificado_en: 2026-11-23
+verificado_en: 2026-12-07
 idioma: es
 temas:
   - tema-vivienda
@@ -79,4 +79,4 @@ informacion:
   origen: paquete-publicacion
   faltan: []
   heredado: false
-vistas_al_verificar: 23
+vistas_al_verificar: 406

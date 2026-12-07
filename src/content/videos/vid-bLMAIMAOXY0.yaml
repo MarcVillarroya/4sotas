@@ -28,7 +28,7 @@ miniatura_local: /assets/videos/bLMAIMAOXY0.webp
 insercion: disponible
 estado_youtube: publico
 privacidad_api: public
-verificado_en: 2026-11-23
+verificado_en: 2026-12-07
 idioma: es
 temas:
   - tema-nomina
@@ -62,4 +62,4 @@ informacion:
   origen: paquete-publicacion
   faltan: []
   heredado: false
-vistas_al_verificar: 91
+vistas_al_verificar: 93

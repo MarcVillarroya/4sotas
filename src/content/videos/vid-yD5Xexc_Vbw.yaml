@@ -11,14 +11,16 @@ autorias:
   revisor: aut-revision-factual-qa
 fuentes: []
 seo:
-  descripcion: "Pensión 2027: cuánto sube con el 3,6 % estimado. Ejemplos de 1.000, 1.500 y 2.000 € al mes y el incremento anual en 14 pagas."
+  descripcion: "Pensión 2027: cuánto sube con el 3,6 % estimado. Ejemplos de
+    1.000, 1.500 y 2.000 € al mes y el incremento anual en 14 pagas."
   noindex: false
 actualizacion:
   politica: revision-anual
 youtube_id: yD5Xexc_Vbw
 slug: cuanto-cobraras-pension-2027
 titulo: ¿Cuánto cobrarás de pensión en 2027?
-descripcion_corta: "La subida estimada del 3,6 % traducida a euros: 54 € más por paga y 756 € brutos al año en 14 pagas para una pensión de 1.500 €."
+descripcion_corta: "La subida estimada del 3,6 % traducida a euros: 54 € más por
+  paga y 756 € brutos al año en 14 pagas para una pensión de 1.500 €."
 publicado_en: 2026-11-30
 duracion_iso: PT38S
 miniatura: https://i.ytimg.com/vi/yD5Xexc_Vbw/maxresdefault.jpg
@@ -26,7 +28,7 @@ miniatura_local: /assets/videos/yD5Xexc_Vbw.webp
 insercion: disponible
 estado_youtube: publico
 privacidad_api: public
-verificado_en: 2026-12-03
+verificado_en: 2026-12-07
 idioma: es
 temas:
   - tema-trabajo
@@ -36,15 +38,22 @@ transcripcion: false
 capitulos: []
 informacion:
   estado: completo
-  resumen: "Las pensiones contributivas podrían subir un 3,6 % en 2027. Una pensión de 1.500 € pasaría a 1.554 €: 54 € más por paga y 756 € brutos al año en 14 pagas. Es una estimación basada en la media del IPC de doce meses; la cifra definitiva se conoce cuando el INE publica el dato de noviembre."
+  resumen: "Las pensiones contributivas podrían subir un 3,6 % en 2027. Una
+    pensión de 1.500 € pasaría a 1.554 €: 54 € más por paga y 756 € brutos al
+    año en 14 pagas. Es una estimación basada en la media del IPC de doce meses;
+    la cifra definitiva se conoce cuando el INE publica el dato de noviembre."
   que_cubre:
     - Cuánto sube la pensión según la media del IPC de doce meses (art. 58 LGSS).
     - "Tres ejemplos en euros: 1.000, 1.500 y 2.000 € al mes."
     - "El incremento anual en 14 pagas: 504, 756 y 1.008 € brutos."
   que_no_cubre:
-    - "No es la cifra oficial: es una estimación con el 3,6 % provisional; el dato definitivo publicado después es del 3,5 %."
-    - "No cubre las pensiones mínimas ni las no contributivas, que tienen incrementos específicos."
-  para_quien: Pensionistas, hijos y nietos de pensionistas y cualquier persona que quiera entender la subida en dinero real.
+    - "No es la cifra oficial: es una estimación con el 3,6 % provisional; el
+      dato definitivo publicado después es del 3,5 %."
+    - "No cubre las pensiones mínimas ni las no contributivas, que tienen
+      incrementos específicos."
+  para_quien: Pensionistas, hijos y nietos de pensionistas y cualquier persona que
+    quiera entender la subida en dinero real.
   origen: paquete-publicacion
   faltan: []
   heredado: false
+vistas_al_verificar: 1122

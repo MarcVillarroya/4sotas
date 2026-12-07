@@ -37,7 +37,7 @@ miniatura_local: /assets/videos/iat5xP27vqo.webp
 insercion: disponible
 estado_youtube: publico
 privacidad_api: public
-verificado_en: 2026-11-23
+verificado_en: 2026-12-07
 idioma: es
 temas:
   - tema-ahorro
@@ -66,4 +66,4 @@ informacion:
   origen: paquete-publicacion
   faltan: []
   heredado: false
-vistas_al_verificar: 47
+vistas_al_verificar: 48

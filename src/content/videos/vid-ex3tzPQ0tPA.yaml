@@ -11,14 +11,18 @@ autorias:
   revisor: aut-revision-factual-qa
 fuentes: []
 seo:
-  descripcion: "Cómo funciona el sistema de pensiones en España: de dónde sale el dinero, cuánto cuesta y qué pasa cuando cambia el equilibrio entre trabajadores y jubilados."
+  descripcion: "Cómo funciona el sistema de pensiones en España: de dónde sale el
+    dinero, cuánto cuesta y qué pasa cuando cambia el equilibrio entre
+    trabajadores y jubilados."
   noindex: false
 actualizacion:
   politica: revision-anual
 youtube_id: ex3tzPQ0tPA
 slug: pensiones-2027-acueducto
 titulo: "Pensiones 2027: ¿aguantará el acueducto español?"
-descripcion_corta: Tu pensión no está guardada en una cuenta con tu nombre. El documental recorre el acueducto que sostiene a los pensionistas y quién tendrá que subir el agua.
+descripcion_corta: Tu pensión no está guardada en una cuenta con tu nombre. El
+  documental recorre el acueducto que sostiene a los pensionistas y quién tendrá
+  que subir el agua.
 publicado_en: 2026-12-06
 duracion_iso: PT8M56S
 miniatura: https://i.ytimg.com/vi/ex3tzPQ0tPA/maxresdefault.jpg
@@ -26,7 +30,7 @@ miniatura_local: /assets/videos/ex3tzPQ0tPA.webp
 insercion: disponible
 estado_youtube: publico
 privacidad_api: public
-verificado_en: 2026-12-06
+verificado_en: 2026-12-07
 idioma: es
 temas:
   - tema-trabajo
@@ -55,16 +59,29 @@ capitulos:
     segundo: 474
 informacion:
   estado: completo
-  resumen: "Tu pensión no está guardada en una cuenta con tu nombre. Cada mes, las cotizaciones de quienes trabajan pagan la pensión de quienes ya se jubilaron: es un acueducto que no almacena el agua, la hace pasar. El documental recorre de dónde sale el dinero, a quién llega (10.568.107 pensiones), qué presión soporta (2,36 ocupados por pensionista) y qué decisiones hacen falta para que el agua siga llegando en 2027."
+  resumen: "Tu pensión no está guardada en una cuenta con tu nombre. Cada mes, las
+    cotizaciones de quienes trabajan pagan la pensión de quienes ya se
+    jubilaron: es un acueducto que no almacena el agua, la hace pasar. El
+    documental recorre de dónde sale el dinero, a quién llega (10.568.107
+    pensiones), qué presión soporta (2,36 ocupados por pensionista) y qué
+    decisiones hacen falta para que el agua siga llegando en 2027."
   que_cubre:
-    - "Cómo funciona el sistema de reparto: la cotización de hoy paga la pensión de hoy, sin una hucha con tu nombre."
-    - "De dónde sale el dinero y en qué se va: cotizaciones, transferencias del Estado, gasto y déficit del sistema."
-    - "Las cifras que sostienen el debate: 10.568.107 pensiones, pensión media de 1.580,60 € y brecha de género del 29,2 %."
-    - "La presión demográfica y las palancas reales: empleo, productividad, inmigración, impuestos o menos pensión."
+    - "Cómo funciona el sistema de reparto: la cotización de hoy paga la pensión
+      de hoy, sin una hucha con tu nombre."
+    - "De dónde sale el dinero y en qué se va: cotizaciones, transferencias del
+      Estado, gasto y déficit del sistema."
+    - "Las cifras que sostienen el debate: 10.568.107 pensiones, pensión media
+      de 1.580,60 € y brecha de género del 29,2 %."
+    - "La presión demográfica y las palancas reales: empleo, productividad,
+      inmigración, impuestos o menos pensión."
   que_no_cubre:
-    - "No es asesoramiento financiero ni una predicción electoral: analiza el sistema con datos publicados."
-    - No entra en el detalle de cada modalidad de pensión ni en casos personales de jubilación.
-  para_quien: Para quien cotiza y quiere entender qué hay detrás de su nómina, y para quien cobra una pensión y quiere saber qué sostiene el sistema.
+    - "No es asesoramiento financiero ni una predicción electoral: analiza el
+      sistema con datos publicados."
+    - No entra en el detalle de cada modalidad de pensión ni en casos personales
+      de jubilación.
+  para_quien: Para quien cotiza y quiere entender qué hay detrás de su nómina, y
+    para quien cobra una pensión y quiere saber qué sostiene el sistema.
   origen: paquete-publicacion
   faltan: []
   heredado: false
+vistas_al_verificar: 6

@@ -11,14 +11,17 @@ autorias:
   revisor: aut-revision-factual-qa
 fuentes: []
 seo:
-  descripcion: "Bitcoin cae un 12,4 % tras el aviso cuántico de Google, Microsoft y OpenAI: qué riesgo real tiene y qué falta por demostrar."
+  descripcion: "Bitcoin cae un 12,4 % tras el aviso cuántico de Google, Microsoft
+    y OpenAI: qué riesgo real tiene y qué falta por demostrar."
   noindex: false
 actualizacion:
   politica: revision-anual
 youtube_id: FCwTf6yLlhg
 slug: bitcoin-alerta-cuantica
 titulo: Bitcoin cae por la alerta cuántica de Google y OpenAI
-descripcion_corta: Ocho tecnológicas avisan del riesgo cuántico y Bitcoin cae un 12,4 %. Qué podría romperse, qué no se ha demostrado y qué haría falta para protegerse.
+descripcion_corta: Ocho tecnológicas avisan del riesgo cuántico y Bitcoin cae un
+  12,4 %. Qué podría romperse, qué no se ha demostrado y qué haría falta para
+  protegerse.
 publicado_en: 2026-12-04
 duracion_iso: PT41S
 miniatura: https://i.ytimg.com/vi/FCwTf6yLlhg/maxresdefault.jpg
@@ -26,7 +29,7 @@ miniatura_local: /assets/videos/FCwTf6yLlhg.webp
 insercion: disponible
 estado_youtube: publico
 privacidad_api: public
-verificado_en: 2026-12-04
+verificado_en: 2026-12-07
 idioma: es
 temas:
   - tema-inversion
@@ -35,16 +38,29 @@ transcripcion: false
 capitulos: []
 informacion:
   estado: completo
-  resumen: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firman un comunicado sobre criptografía poscuántica y Bitcoin cae un 12,4 %. Un ordenador cuántico potente podría romper las firmas ECDSA que protegen las criptomonedas, pero la misma amenaza alcanza a bancos, gobiernos y buena parte de Internet. Nadie ha demostrado un ataque así y la red puede migrar a criptografía resistente.
+  resumen: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y
+    Oracle firman un comunicado sobre criptografía poscuántica y Bitcoin cae un
+    12,4 %. Un ordenador cuántico potente podría romper las firmas ECDSA que
+    protegen las criptomonedas, pero la misma amenaza alcanza a bancos,
+    gobiernos y buena parte de Internet. Nadie ha demostrado un ataque así y la
+    red puede migrar a criptografía resistente.
   que_cubre:
-    - Por qué un ordenador cuántico pondría en riesgo las firmas digitales que protegen Bitcoin.
-    - Qué dice exactamente el comunicado de las ocho tecnológicas y qué se ha demostrado, que es nada.
-    - "Por qué la amenaza no es solo de Bitcoin: alcanza a bancos, gobiernos y buena parte de Internet."
-    - "Qué haría falta para protegerse: migrar la red a criptografía resistente antes de que el riesgo sea real."
+    - Por qué un ordenador cuántico pondría en riesgo las firmas digitales que
+      protegen Bitcoin.
+    - Qué dice exactamente el comunicado de las ocho tecnológicas y qué se ha
+      demostrado, que es nada.
+    - "Por qué la amenaza no es solo de Bitcoin: alcanza a bancos, gobiernos y
+      buena parte de Internet."
+    - "Qué haría falta para protegerse: migrar la red a criptografía resistente
+      antes de que el riesgo sea real."
   que_no_cubre:
-    - No predice el precio de Bitcoin ni recomienda comprar, vender o mantener criptomonedas.
-    - "No afirma que exista un ordenador cuántico capaz de romper Bitcoin hoy: eso no se ha demostrado."
-  para_quien: Para quien ha visto caer Bitcoin y leer «alerta cuántica» sin saber si es un riesgo real o una forma de vender miedo.
+    - No predice el precio de Bitcoin ni recomienda comprar, vender o mantener
+      criptomonedas.
+    - "No afirma que exista un ordenador cuántico capaz de romper Bitcoin hoy:
+      eso no se ha demostrado."
+  para_quien: Para quien ha visto caer Bitcoin y leer «alerta cuántica» sin saber
+    si es un riesgo real o una forma de vender miedo.
   origen: paquete-publicacion
   faltan: []
   heredado: false
+vistas_al_verificar: 201
