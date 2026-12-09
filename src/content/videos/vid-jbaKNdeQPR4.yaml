@@ -1,5 +1,5 @@
 id: vid-jbaKNdeQPR4
-status: revision
+status: publicado
 universo: oros
 creado: 2026-12-04
 publicado: 2026-12-04
@@ -11,25 +11,22 @@ autorias:
   revisor: aut-revision-factual-qa
 fuentes: []
 seo:
-  descripcion: "El euríbor sube al 3,314 %: una hipoteca variable de 150.000 €
-    pasa de 728 € a 818 € al mes, 1.076 € más al año."
+  descripcion: "El euríbor sube al 3,314 %: una hipoteca variable de 150.000 € pasa de 728 € a 818 € al mes, 1.076 € más al año."
   noindex: false
 actualizacion:
   politica: revision-anual
 youtube_id: jbaKNdeQPR4
 slug: hipoteca-euribor
 titulo: Tu hipoteca podría subir más de 1.000 € al año
-descripcion_corta: "El euríbor sube al 3,314 %, su nivel más alto desde julio de
-  2024. Qué supone para una hipoteca variable de 150.000 € a 25 años: de 728 € a
-  818 € al mes."
+descripcion_corta: "El euríbor sube al 3,314 %, su nivel más alto desde julio de 2024. Qué supone para una hipoteca variable de 150.000 € a 25 años: de 728 € a 818 € al mes."
 publicado_en: 2026-12-04
 duracion_iso: PT36S
 miniatura: https://i9.ytimg.com/vi/jbaKNdeQPR4/maxresdefault.jpg?sqp=CIDP2dgG&rs=AOn4CLB6bwTZjHYUYEjlQGhhYlSEK3v0ig
 miniatura_local: /assets/videos/jbaKNdeQPR4.webp
 insercion: disponible
-estado_youtube: programado
-privacidad_api: private
-verificado_en: 2026-12-07
+estado_youtube: publico
+privacidad_api: public
+verificado_en: 2026-12-09
 idioma: es
 temas:
   - tema-vivienda
@@ -38,26 +35,16 @@ transcripcion: false
 capitulos: []
 informacion:
   estado: completo
-  resumen: "El euríbor a doce meses cierra noviembre en el 3,314 %, 1,097 puntos
-    más que hace un año y su nivel más alto desde julio de 2024. En una hipoteca
-    variable de 150.000 € a 25 años con diferencial del 1 %, la revisión anual
-    lleva la cuota de 728,36 € a 817,99 €: 89,63 € más al mes y 1.075,56 € al
-    año por la misma casa. Quien tenga tipo fijo firmado no nota la subida."
+  resumen: "El euríbor a doce meses cierra noviembre en el 3,314 %, 1,097 puntos más que hace un año y su nivel más alto desde julio de 2024. En una hipoteca variable de 150.000 € a 25 años con diferencial del 1 %, la revisión anual lleva la cuota de 728,36 € a 817,99 €: 89,63 € más al mes y 1.075,56 € al año por la misma casa. Quien tenga tipo fijo firmado no nota la subida."
   que_cubre:
-    - El dato del euríbor de noviembre y por qué es el más alto desde julio de
-      2024.
-    - Cómo se traduce la subida en la cuota de una hipoteca variable concreta,
-      mes a mes y año a año.
-    - Por qué la revisión anual convierte 90 € mensuales en más de 1.000 € al
-      año.
+    - El dato del euríbor de noviembre y por qué es el más alto desde julio de 2024.
+    - Cómo se traduce la subida en la cuota de una hipoteca variable concreta, mes a mes y año a año.
+    - Por qué la revisión anual convierte 90 € mensuales en más de 1.000 € al año.
     - "Qué pasa si la hipoteca es a tipo fijo: la cuota pactada no se revisa."
   que_no_cubre:
-    - No predice hacia dónde irá el euríbor ni recomienda contratar un tipo fijo
-      o variable.
-    - "No calcula el caso de cada hipoteca: la cifra es una simulación con
-      supuestos explícitos."
-  para_quien: Para quien tiene hipoteca variable y ha oído que el euríbor sube sin
-    saber cuánto le toca pagar de más.
+    - No predice hacia dónde irá el euríbor ni recomienda contratar un tipo fijo o variable.
+    - "No calcula el caso de cada hipoteca: la cifra es una simulación con supuestos explícitos."
+  para_quien: Para quien tiene hipoteca variable y ha oído que el euríbor sube sin saber cuánto le toca pagar de más.
   origen: paquete-publicacion
   faltan: []
   heredado: false
